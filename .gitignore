@@ -1,5 +1,4 @@
-# Model weights and downloaded checkpoints
-models/
+# Large model weights and checkpoints (keep model source code/configs)
 *.safetensors
 *.ckpt
 *.pt
@@ -7,32 +6,61 @@ models/
 *.bin
 *.gguf
 *.onnx
+*.engine
+*.tflite
+*.model
 
-# Source datasets and generated media
-datasets/
-dataset/
+# Hugging Face / framework download caches
+**/.cache/
+**/blobs/
+**/snapshots/
+**/refs/
+
+# Local datasets, generated latent caches and outputs
+/datasets/
+/dataset/
+/cache/
+/outputs/
+/logs/
+/test_images/
+/vae/
+
+# Local media files (never commit source or generated media)
 *.mp4
 *.mov
 *.mkv
 *.avi
 *.webm
+*.m4v
+*.mpg
+*.mpeg
+*.wmv
+*.flv
+*.ts
+*.mts
+*.m2ts
+*.3gp
 *.wav
 *.flac
 *.mp3
+*.m4a
+*.aac
+*.ogg
 
-# Generated latent caches, logs and outputs
-cache/
-outputs/
-logs/
+# Runtime logs and generated reports
 *.log
+*.tmp
+*.temp
 
 # Python environments and generated files
 .venv/
 venv/
-__pycache__/
+env/
+**/__pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
 
 # Secrets and local machine settings
 .env
