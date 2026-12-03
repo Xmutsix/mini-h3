@@ -1,0 +1,41 @@
+# Model weights and downloaded checkpoints
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+*.onnx
+
+# Source datasets and generated media
+datasets/
+dataset/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.flac
+*.mp3
+
+# Generated latent caches, logs and outputs
+cache/
+outputs/
+logs/
+*.log
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and local machine settings
+.env
+.env.*
+!.env.example
+local_config.*
